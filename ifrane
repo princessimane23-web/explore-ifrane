@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Ifrane</title>
+    <style>
+        body {font-family: Arial, sans-serif; margin:0; padding:0; line-height:1.6; scroll-behavior: smooth;}
+        header {background: #8B0000; color:white; padding:20px 0; text-align:center;}
+        nav {background: #333; position: sticky; top: 0; z-index: 100;}
+        nav ul {list-style: none; margin:0; padding:0; display:flex; justify-content:center;}
+        nav ul li {margin:0 15px;}
+        nav ul li a {color:white; text-decoration:none; font-weight:bold; padding:15px 0; display:block;}
+        nav ul li a:hover {text-decoration:underline;}
+        section {padding:40px 20px; max-width:1000px; margin: auto;}
+        h2 {color: #8B0000;}
+        .btn {display:inline-block; background:#8B0000; color:white; padding:10px 20px; text-decoration:none; border-radius:5px; margin-top:10px;}
+        .btn:hover {background:#a50000;}
+        footer {background:#333; color:white; text-align:center; padding:20px;}
+        .cards {display:flex; flex-wrap: wrap; gap:20px; justify-content:center;}
+        .card {border:1px solid #ccc; border-radius:10px; padding:20px; flex:1 1 250px; max-width:300px; background:#f9f9f9; text-align:center; transition: transform 0.3s, box-shadow 0.3s;}
+        .card:hover {transform: translateY(-5px); box-shadow: 0 10px 20px rgba(0,0,0,0.2);}
+        img {max-width:100%; border-radius:10px; margin-bottom:10px;}
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Explore Ifrane</h1>
+    <p>Your ultimate guide to the Little Switzerland of Morocco!</p>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#things">Things to Do</a></li>
+        <li><a href="#nature">Nature & Outdoors</a></li>
+        <li><a href="#food">Cafés & Food</a></li>
+        <li><a href="#events">Events & Festivals</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="things">
+    <h2>Things to Do in Ifrane</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1575280062808-93d4ad2dc41f" alt="Michlifen Ski Resort">
+            <h3>Michlifen Ski Resort</h3>
+            <p>Skiing, snowboarding, and sledding in winter — a must-visit for adventure lovers.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1560413572-7f0f4e13c67d" alt="Cedar Forest Hiking">
+            <h3>Hiking & Forest Walks</h3>
+            <p>Explore cedar forests, spot monkeys, and enjoy panoramic trails.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1603816241770-2f3b50c58d4f" alt="Al Akhawayn University">
+            <h3>Al Akhawayn University</h3>
+            <p>Discover the stunning campus architecture and peaceful surroundings.</p>
+        </div>
+    </div>
+</section>
+
+<section id="nature">
+    <h2>Nature & Outdoors</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1583422408340-15c5b0b61b53" alt="Dayet Aoua Lake">
+            <h3>Dayet Aoua Lake</h3>
+            <p>Perfect for walking, picnics, and taking beautiful photos.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1564694202779-bc908c327862" alt="Michlifen Lake">
+            <h3>Michlifen Lake</h3>
+            <p>Relax by the water, go fishing, or enjoy a calm nature escape.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505576391880-4f94f5f03f0e" alt="Seasonal Adventures">
+            <h3>Seasonal Adventures</h3>
+            <p>Winter skiing, spring flower walks, and summer hiking trails.</p>
+        </div>
+    </div>
+</section>
+
+<section id="food">
+    <h2>Cafés & Food</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b" alt="Cozy Café">
+            <h3>Cozy Cafés</h3>
+            <p>Hot chocolate, Moroccan tea, pastries — perfect for a relaxing break.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092" alt="Local Restaurant">
+            <h3>Local Restaurants</h3>
+            <p>Enjoy traditional tagine, couscous, and grilled meats in charming spots.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1529692236671-f1d12c2f1e97" alt="Bakery & Sweets">
+            <h3>Bakeries & Sweets</h3>
+            <p>Discover delightful local desserts and Instagram-worthy treats.</p>
+        </div>
+    </div>
+</section>
+
+<section id="events">
+    <h2>Events & Festivals</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1565629481778-df5f71191e23" alt="Ifrane International Marathon">
+            <h3>Ifrane International Marathon</h3>
+            <p>Join or watch this exciting annual running event in the city.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f1" alt="Ski Competition">
+            <h3>Seasonal Ski Competitions</h3>
+            <p>Winter sports competitions that attract visitors from all over.</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1504266271065-2f989bf2caba" alt="University Cultural Event">
+            <h3>University & Cultural Events</h3>
+            <p>Music, arts, and cultural festivals at Al Akhawayn University.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact & Share Your Tips</h2>
+    <p>Have a favorite spot in Ifrane or a tip for visitors? Send us a message!</p>
+    <form>
+        <input type="text" placeholder="Your Name" required style="padding:10px; width:100%; margin-bottom:10px;">
+        <input type="email" placeholder="Your Email" required style="padding:10px; width:100%; margin-bottom:10px;">
+        <textarea placeholder="Your Message" required style="padding:10px; width:100%; margin-bottom:10px;"></textarea>
+        <button type="submit" class="btn">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 Explore Ifrane. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
